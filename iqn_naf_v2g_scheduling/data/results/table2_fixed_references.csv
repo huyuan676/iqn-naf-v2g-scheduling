@@ -1,0 +1,6 @@
+method,cost_cny_mean,cost_cny_sd,saving_pct,shortfall_kwh_mean,shortfall_kwh_sd,departure_gap_kwh_mean,sessions_with_gap_pct,seeds_without_gap,compliant_seeds
+Unmanaged charging,8.734,0.0,0.0,0.0,0.0,0.0,0.0,--,--
+Rule A,4.267,0.0,60.3,0.0,0.0,0.0,0.0,--,--
+Rule B,1.592,0.0,96.4,0.0,0.0,0.0,0.0,--,--
+"MPC, 10% error",1.644,0.013,95.7,0.0,0.0,0.0,0.0,--,--
+Perfect foresight,1.327,0.0,100.0,0.0,0.0,0.0,0.0,--,--

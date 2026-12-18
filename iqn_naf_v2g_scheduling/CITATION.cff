@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: >-
+  If you use this repository, please cite the paper and this software archive.
+title: >-
+  IQN-NAF: An Actor-Free Distributional Reinforcement Learning Method for
+  Electric Vehicle Charging and Discharging Scheduling
+version: 1.0.0
+date-released: 2026-12-18
+authors:
+  - family-names: Hu
+    given-names: Yuan
+  - family-names: Luo
+    given-names: Peiming
+  - family-names: Zhang
+    given-names: Guidong
+  - family-names: Zhu
+    given-names: Zhengwen
